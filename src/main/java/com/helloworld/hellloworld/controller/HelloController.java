@@ -9,5 +9,12 @@ public class HelloController {
     public String sayHello() {
         return "PR Insight Engine is Live!";
     }
+
+    @GetMapping("/test")
+    public String test() {
+        // Intentional messy code for AI to find
+        String msg = "Testing the AI";
+        return msg;
+    }
 }
 
